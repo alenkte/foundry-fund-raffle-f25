@@ -48,6 +48,13 @@ contract HelperConfig is CodeConstants, Script {
         return getConfigByChainId(block.chainid);
     }
 
+    function setConfig(
+        uint256 chainId,
+        NetworkConfig memory networkConfig
+    ) public {
+        networkConfigs[chainId] = networkConfig;
+    }
+
     function getConfigByChainId(
         uint256 chainId
     ) public returns (NetworkConfig memory) {
@@ -98,7 +105,7 @@ contract HelperConfig is CodeConstants, Script {
                 interval: 30,
                 vrfCoordinator: 0x9DdfaCa8183c41ad55329BdeeD9F6A8d53168B1B,
                 gasLane: 0x787d74caea10b2b357790d5b5247c2f63d1d91572a9846f780606e4d953677ae,
-                subscriptionId: 0,
+                subscriptionId: 7834347740715080118290477033819171403380125794814562394751028557906316732958,
                 callbackGasLimit: 500000,
                 link: 0x779877A7B0D9E8603169DdbD7836e478b4624789,
                 account: 0x0ADf707838CDc0aBd5Cc361A9C680CEe4487F148
